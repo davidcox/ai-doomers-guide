@@ -378,7 +378,7 @@ addEventListener('keyup',e=>{if((e.key==='t'||e.key==='T')&&held){held=false;if(
 
 // Looks through every page of the site. The words are fetched when they are first asked for
 (()=>{const f=document.querySelector('#find');if(!f)return;const i=f.querySelector('input'),out=f.querySelector('div'),root=document.documentElement.dataset.root||'';
-let asked=null;const load=()=>asked||(asked=new Promise(r=>{const s=document.createElement('script');s.src=root+'a/find.408272cf50.js';s.onload=r;document.head.append(s)}));
+let asked=null;const load=()=>asked||(asked=new Promise(r=>{const s=document.createElement('script');s.src=root+'a/find.5b0091126a.js';s.onload=r;document.head.append(s)}));
 const fold=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,''),starts=(s,q)=>(' '+s).replace(/[^\p{L}\p{N}]/gu,' ').includes(' '+q);
 const show=async()=>{await load();const w=fold(i.value).split(/\s+/).filter(Boolean);f.parentElement.classList.toggle('finding',w.length>0);if(!w.length){out.replaceChildren();return}const hits=[];
 for(const[t,u,s]of FIND)for(const[h,id,x]of s){const T=fold(t),H=fold(h),X=fold(x);let points=0,own=!id;if(w.every(q=>{const a=starts(T,q)?(id?1:8):0,b=starts(H,q)?5:0,c=starts(X,q)?1:0;if(b||c)own=true;points+=a+b+c;return a+b+c>0})&&own)hits.push({points,t,h,to:root+u+(id?'#'+id:''),x,X})}

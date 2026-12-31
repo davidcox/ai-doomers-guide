@@ -15,6 +15,10 @@ PAGES, OUT = HERE / "pages", HERE / "docs"
 PDF = "ai-doomers-guide.pdf"
 URL = "https://davidcox.github.io/ai-doomers-guide"
 
+# At the foot of every page, since a reader may arrive at any of them
+NOTICE = ("General information, not financial, legal, medical or other professional advice. "
+          "The views are the author’s own and do not represent those of any employer.")
+
 # file, name in the bar, title, first line, where it begins in the guide
 PLAN = [
     ("start", "Start here", "What to do first", "Fourteen actions, ranked by likelihood, harm and cost.", "## What to do first"),
@@ -71,6 +75,7 @@ def main():
             if n in home: return f"[]({home[n]}.dj)"
             return f"[]({named[n]}.dj#{n})"
         t = re.sub(r"\[\]\(#([\w-]+)\)", link, t)
+        t += "\n\n{title=\"Disclaimer\"}\n::: note\n" + NOTICE + "\n:::"
         if order < len(PLAN): t += f"\n\n_Next:_ [{PLAN[order][2]}]({PLAN[order][0]}.dj)"
         if cited:
             t += "\n\n## References\n\n::: references\n" + "\n".join(f"- {{#{r}}}\n  {refs[r]}" for r in cited) + "\n:::"
