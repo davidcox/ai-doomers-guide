@@ -1,4 +1,4 @@
-{kind="Guide" version="1.6" date="December 2026"}
+{kind="Guide" version="1.7" date="December 2026"}
 # The AI Doomer's Guide to Weathering the AIpocalypse
 
 {.lede}
@@ -458,6 +458,11 @@ Never pack biologics or insulin directly against water-ice packs from a freezer 
 - {#nfpa}
   Minnesota State Fire Marshal. LP gas inside buildings. <https://dps.mn.gov/divisions/sfm/fire-code/fire-code-information-topic/lp-gas-inside-buildings>
 :::
+
+{.unnumbered}
+## License
+
+This guide may be shared and adapted, for any purpose, under the [Creative Commons Attribution 4.0 International license](https://creativecommons.org/licenses/by/4.0/). Credit “The AI Doomer’s Guide to Weathering the AIpocalypse”, link to the license, and say whether changes were made. Take particular care to mark any change to a dose, a temperature or a safety warning.
 
 {#card .fresh}
 ## Emergency card: the first 15 minutes

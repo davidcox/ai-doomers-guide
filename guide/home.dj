@@ -1,4 +1,4 @@
-{url="@URL@" name="AI Doomer’s Guide" line="Weathering the AIpocalypse" nav="start; checklists; emergency; PDF=@URL@/@PDF@" forms="pages" contents="no"}
+{url="@URL@" name="AI Doomer’s Guide" line="Weathering the AIpocalypse" nav="start; checklists; emergency; PDF=@URL@/@PDF@" license="CC BY 4.0" forms="pages" contents="no"}
 # @TITLE@
 
 {.lede}
@@ -35,4 +35,4 @@ Keep 3 days of water, a light, and a battery carbon monoxide alarm. [Water](wate
 ::: pages
 :::
 
-Prefer paper? [Download the whole guide as a PDF](@PDF@), version @VERSION@.
+Prefer paper? [Download the whole guide as a PDF](@PDF@), version @VERSION@. The guide may be shared and adapted under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with credit to its title and a note of any changes.

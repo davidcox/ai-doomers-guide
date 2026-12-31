@@ -91,5 +91,7 @@ def main():
     run("pages", HERE / "guide/guide.dj", "--out", PAGES / PDF)
     shutil.rmtree(OUT, ignore_errors=True)
     run("site", PAGES, "--out", OUT)
+    # The fonts and scripts on every page have licenses of their own, which go where they go
+    shutil.copytree(HERE / "licenses", OUT / "licenses")
 
 main()
