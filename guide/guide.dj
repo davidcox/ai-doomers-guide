@@ -1,0 +1,497 @@
+{kind="Guide" version="1.5" date="December 2026"}
+# The AI Doomer's Guide to Weathering the AIpocalypse
+
+{.lede}
+*Disclaimer:* this is a very comprehensive guide to mitigating a wide variety of black swan, worst-case scenarios. It is not a claim that these things will happen, but a guide to weathering them if they did.
+
+## Summary
+
+Modern households depend on tightly coupled networks run by software: centralized cloud providers, top-heavy equity benchmarks, automated clearinghouses, utilities under SCADA control, and offshore supply chains. Fast progress in AI has compressed the time from a disclosed vulnerability to a working exploit from weeks to minutes, and has eroded trust in digital audio, video and text. Great-power competition, fragile maritime chokepoints and sovereign debt pressures have raised the physical and macroeconomic tail risks.
+
+Personal and financial defense rests on six pillars.
+
+1. _Income that can be interrupted._ Hold enough liquid reserves to cover 6–12 months of essential expenses, insure against disability, death and liability, and keep the legal papers current. For most households, loss of income is likelier than any other event in this guide.
+2. _Zero-trust verification._ Treat every unexpected urgent call, video, email or wire instruction as untrusted until it is verified out of band, through a channel established beforehand or a family safe word.
+3. _Custodial compartments._ Hold 85–90% of net worth in a transfer-locked “Vault”, split across two unaffiliated custodians, with no debit, check, margin or P2P links. Keep only 10–15% across two separate daily operating banks, the “Wallets”.
+4. _An allocation that resists bubbles and stagflation._ Avoid the technology concentration of cap-weighted funds (about 35% of the S&P 500, or 45% with communication services) and long-duration nominal bonds. Pair short U.S. Treasury bills and TIPS with equal-weight and cash-flow equities, international currencies, gold, commodities and energy, and unleveraged real estate.
+5. _Upstream geopolitical redundancy._ Hedge against offshore drug-ingredient cutoffs, East Asian semiconductor bottlenecks, sabotage of undersea cables and GPS, and single-currency fiscal repression. The means are 90–180 days of prescriptions, spare configured hardware, physical bullion and cash, offline CUSIP records, and current passports.
+6. _Physical continuity._ Store water for 14 days and food for 30–90, with a way to treat more water, solar-recharged LiFePO~4~ backup power, and active cold storage for medicines at 2–8 °C.
+
+[](#first) ranks the actions by what they are worth, and [](#actions) lists them by when they are due. [](#card) is a one-page emergency card to print and keep offline.
+
+{#first}
+## What to do first
+
+The guide covers events that differ greatly in how likely they are. [](#ranking) ranks the actions by what they protect against, how likely that is, how much harm it does, and what the action costs. The ratings are judgments for a typical U.S. household, not statistics, and each household should change them to fit. Someone who depends on insulin, or who is about to close on a house, will rank those rows first.
+
+{#ranking .wide}
+| action | when | protects against | likelihood | harm | cost |
+|---|---|---|---|---|---|
+| Income reserve of 6–12 months | First | Job loss, illness | Common | High | Time to save |
+| Security keys, freezes, transfer locks, safe word | First | Account theft, impersonation | Common | High | Low |
+| Disability, life, liability and flood cover | First | Loss of earner, lawsuit, flood | Possible | Severe | Medium |
+| Wills, proxies, beneficiaries | First | Death or incapacity | Possible | High | Low to medium |
+| 3 days of water and light, CO alarms | First | Short outages | Common | Moderate | Low |
+| Second bank, second custodian, some cash | Next | Frozen account, payment outage | Possible | Moderate | None |
+| 90-day prescriptions | Next | Drug shortages | Possible | High if dependent | Low |
+| In-person wire checks | Next | Diverted closing funds | Rare | Severe | None |
+| 14 days of water, 30 of food | Next | Storms, regional outages | Possible | High | Low to medium |
+| Power station and solar | Next | Outages of days to weeks | Possible | High if dependent | High |
+| Portfolio shift | Later | Equity crash, stagflation | Possible | High | Forgone returns |
+| Spare laptop and phone | Later | Breakage, supply freeze | Possible | Moderate | Medium |
+| 60 days of bulk food and fuel | Later | National supply failure | Rare | Severe | Medium |
+| Long-term water source | Later | Multi-month grid failure | Rare | Severe | Medium |
+
+^ Actions in order. “Later” means once the rest is done. Likelihood is over ten years: common, more than 1 in 10; possible, 1 in 100 to 1 in 10; rare, less than 1 in 100. Cost: low, under $200; medium, $200–$1,000; high, more than $1,000.
+
+Most of the value is in the actions marked “First”, and much of it costs little. The portfolio shift is placed later because its cost is easy to overlook. Holding fewer equities means lower expected returns, year after year, whether or not a crash comes. It suits those who will need the money soon better than those with decades to wait.
+
+{#income}
+## Income, insurance and legal papers
+
+### Why income comes first
+
+If AI disrupts a household, it may well do so first through a paycheck. This guide does not predict how many jobs will be affected or when. It prepares for one case: work of a particular kind loses value quickly, and many people in the same field look for work at once.
+
+That case differs from an ordinary layoff. The search takes longer, and the next job may pay less. Losses can also arrive together, because both earners, the employer’s stock, the local housing market and the household’s industry may depend on the same thing.
+
+### Runway
+
+Runway is the number of months that a household can pay for essentials without income:
+
+$$`\text{runway in months} = \frac{\text{liquid reserves}}{\text{essential expenses per month}}`
+
+With $40,000 in reserve and $5,000 a month in essentials, it is 8 months. Cutting essentials to $4,000 makes it 10. Count only cash, T-bills and similar holdings. Leave out retirement accounts, home equity and unvested stock, which can be costly, frozen or gone when they are needed.
+
+- _Six months_ suits two earners in unrelated fields.
+- _Twelve months_ suits a single earner, two earners in one field, or work that AI already does in part.
+
+This reserve can be the same money as the first sleeve in [](#baseline). It should be filled before any other part of that allocation is considered.
+
+### Reducing exposure
+
+- _Untangle the risks._ Avoid holding much of the household’s savings in an employer’s stock. A common rule of thumb is no more than 10%.
+- _Lower fixed costs while employed._ Each $500 a month removed from essentials adds about one month to an 8-month runway of $40,000.
+- _Look at tasks, not titles._ List what fills a working week, and mark what AI does acceptably now. Move time toward what is left: judgment, responsibility, physical presence and trust.
+- _Keep options warm._ Stay in touch with former colleagues, keep licenses current, and keep a record of accomplishments that contains nothing confidential. A small second income is easier to enlarge than to start.
+
+{#jobloss}
+### The first 60 days after a job loss
+
+1. _On the first day,_ ask in writing for the severance terms and the date on which health coverage ends. File for unemployment insurance with the state.
+2. _Do not sign a release at once._ Workers aged 40 or older must be given at least 21 days to consider a waiver of age-discrimination claims, or 45 days in a group layoff, and 7 days to revoke it [](#eeoc). An employment lawyer can review the terms.
+3. _In the first week,_ cut spending to essentials and recompute the runway. Call lenders before a payment is missed, not after.
+4. _Within 30 days,_ ask to join a spouse’s health plan, if there is one [](#dol).
+5. _Within 60 days,_ choose a Marketplace plan or COBRA [](#dol). COBRA generally reaches back to the day coverage ended, and the first payment is due within 45 days after it is elected [](#cms). Do not let both windows close.
+
+### Insurance
+
+Insurance is the cheapest protection against losses that are unlikely and ruinous. [](#policies) lists what to check.
+
+{#policies .wide}
+| policy | what it protects | what to check |
+|---|---|---|
+| Health | Savings, from medical bills | The out-of-pocket maximum, and that the reserve could pay it |
+| Disability | Income, from illness or injury | Whether employer cover ends with the job, and whether it covers the insured’s own occupation |
+| Term life | Anyone who depends on the income | That it lasts until the children are independent or the mortgage is paid |
+| Home or renters | The dwelling and its contents | Replacement cost rather than cash value, and current building costs |
+| Flood | What home policies usually leave out | That it is bought early: there is typically a 30-day wait [](#fema) |
+| Umbrella | Savings, from lawsuits | That it sits above the limits of the auto and home policies |
+
+^ Policies to review once a year.
+
+Disability is the one most often missed. The Social Security Administration puts the chance that an insured worker aged 20 becomes disabled before normal retirement age at 24 percent, against 13 percent for dying [](#ssa).
+
+### Legal papers and people
+
+- _Papers._ Each adult needs a will, a durable power of attorney for finances, and a health-care proxy. Beneficiary designations on retirement accounts and life insurance generally override a will, so check them after every marriage, divorce, birth or death.
+- _Access._ Someone trusted must be able to find the fireproof binder, the second security key and the way into the password manager. Strong security that no one else can open becomes a second loss.
+- _People._ Neighbors are the first help to arrive in most emergencies. Know who nearby has medical training, tools, a well or a generator, and who will need help themselves.
+
+{#digital}
+## Digital security and AI-era fraud
+
+### The threats
+
+- _Real-time synthetic impersonation._ Voice cloning and interactive video deepfakes draw on public data to impersonate relatives in crisis, bank fraud desks, title agents, or executives authorizing transfers.
+- _Autonomous attacks at machine speed._ Agentic offensive frameworks continuously scan internet-facing systems, parse routine error logs, chain subtle business-logic flaws, and exploit newly disclosed vulnerabilities on day zero.
+- _Hijacked AI assistants (“excessive agency”)._ Indirect prompt injections hidden in incoming emails, PDFs or web pages can commandeer personal or workplace AI agents that hold read and write permissions over email, cloud storage or financial accounts.
+- _“Harvest now, decrypt later” espionage._ State intelligence actors intercept encrypted financial, legal and medical traffic today, to store it and decrypt it once fault-tolerant quantum computing matures.
+
+### Zero trust at home
+
+- _A dedicated financial identity._ Maintain a standalone, unpublicized email alias used only for banking, brokerage, tax and credit-bureau logins. Never use it for shopping, newsletters, social media or AI apps.
+- _Phishing-resistant hardware MFA._ Replace SMS codes, which are vulnerable to SIM swaps and real-time phishing relays, with FIDO2 passkeys or physical security keys such as YubiKeys. Register at least two physical keys: one primary, and one stored off-site or in a fireproof safe.
+- _An offline family safe word._ Agree on an unwritten, spoken safe word with spouses, parents and children. Hang up at once on any urgent crisis or financial call that lacks it, and verify by dialing a number saved beforehand.
+- _Strict AI sandboxing._ Never grant autonomous browser extensions, coding agents or email copilots persistent OAuth read and write access to a primary inbox, or to a cloud drive that holds tax returns and ID scans.
+- _Credit and deposit freezes._ Keep permanent security freezes active at Equifax, Experian, TransUnion, ChexSystems (which blocks fraudulent checking accounts) and NCTUE.
+- _Post-quantum hygiene._ Encrypt sensitive local archives with AES-256 tools such as VeraCrypt or Cryptomator, since 256-bit symmetric keys remain resilient against known quantum speedups. Use messaging apps that support post-quantum key exchange, such as Signal with PQXDH.
+
+{#custody}
+## Financial accounts and custody
+
+### Why bank and brokerage insurance is not hack insurance
+
+Institutional insurance protects against the insolvency of a firm, not against individual cyber theft at a solvent one. Wire transfers fall primarily under UCC Article 4A rather than consumer Regulation E, which leaves victims exposed if they are tricked into authorizing a transfer. [](#insurance) sets out what each protection covers.
+
+{#insurance .wide}
+| protection | limit | what it covers | where it falls short |
+|---|---|---|---|
+| FDIC / NCUA | $250,000 per depositor, per charter, per ownership category | Failure of the bank or credit union only | Nothing for phishing, malware theft or wire fraud at a solvent bank |
+| SIPC | $500,000 per capacity, with a $250,000 sub-limit for uninvested cash | Missing securities and cash during a brokerage liquidation | Nothing for market losses, or for unauthorized account hacks while the firm is solvent |
+| Regulation E (EFTA) | $50 if a lost or stolen card or code is reported within 2 business days, then $500. *No cap* on later transfers if one shown on a statement goes unreported for 60 days | Unauthorized consumer electronic transfers: ACH, debit, P2P | Excludes business accounts, and “authorized push” wires where a deepfake tricks the owner into sending funds |
+| Custodian cyber guarantees | Typically 100% of losses from unauthorized intrusion | Voluntary reimbursement by the brokerage for third-party intrusion | Often voided by sharing credentials with screen-scraping apps, skipping MFA, or ignoring statements past 30–60 days |
+
+^ What each protection covers, and what it does not.
+
+The 60 days in Regulation E run from the date the bank sends the statement that shows the first unauthorized transfer. Liability is then unlimited for transfers made after the 60 days and before the bank is told [](#rege). Read every bank statement when it arrives, and report anything unfamiliar the same day.
+
+### The Vault and the Wallets
+
+The structure in [](#vault) separates what is saved from what is spent, so that a breach of a daily account does not reach the rest. It also splits the Vault, so that a freeze, an outage or a stolen login at one custodian leaves the household with the other.
+
+{#vault caption="Two Vaults and two Wallets. Each Vault pays into a different Wallet, so one path stays open if a custodian or a bank fails. Transfers begin only inside a Vault."}
+``` diagram
+flow
+lane "Vault, 85–90%"
+  store vault "Vault A"
+  store second "Vault B"
+lane "Wallets, 10–15%"
+  store daily "Operating" "1–2 months"
+  store backup "Backup" "1 month"
+lane "Outside"
+  outside bills "bills, cards, P2P"
+  outside reserve "used if a bank freezes"
+vault > daily "ACH from inside"
+second > backup "ACH from inside"
+daily > bills
+backup > reserve sometimes
+mark vault second
+```
+
+- _The Vault (85–90% of net worth)._ House it at two major custodians that are not affiliated with each other: two brokerages, or a brokerage and a direct Treasury account. At both, disable debit cards, checkwriting, margin loans, and Zelle and Venmo links.
+- _The split._ The halves need not be equal. Each should hold enough T-bills and cash to pay for at least 3 months of essentials, so that losing access to one is an inconvenience. A workplace retirement plan at another firm adds some separation, but does not count as the second half unless its money can be withdrawn.
+- _Locks._ Activate the account-transfer (ACATS) lockdown at both, so that fraudsters cannot pull the portfolio out from a newly opened fake brokerage account. Initiate ACH transfers only from inside a Vault, and delete its routing details from daily checking apps. That alone does not stop a debit by someone who has the account number, so ask each custodian to block incoming ACH debits, or turn on alerts for every withdrawal.
+- _Separate access._ Use a different password for each, and register both security keys at both. Do not link one Vault to the other, or a thief who enters one can reach both.
+- _The operating Wallet (part of the 10–15%)._ Hold 1–2 months of living expenses at a commercial bank for bill autopays, credit-card settlement and P2P apps. This caps the exposure to breaches of merchant databases.
+- _The backup Wallet (part of the 10–15%)._ Hold 1 month of emergency cash at a completely separate bank or credit union, with an independent charter and cloud stack, and backup cards. This insulates the household from ransomware freezes, clearinghouse outages and deposit runs driven by AI disinformation.
+
+To set up the second half, move holdings in kind rather than selling them. An in-kind transfer between taxable accounts of the same owner is generally not a sale, so it causes no capital-gains tax. Lift the ACATS lockdown for the transfer, confirm that cost basis arrived, and lock both accounts again.
+
+The split has a cost: two sets of statements, logins and tax forms, and two accounts for heirs to find. SIPC limits apply separately at each firm, so it also raises that protection. For a household whose savings are small, a single Vault and the backup Wallet may be enough until they grow.
+
+{#portfolio}
+## Portfolio and real estate
+
+### Equity concentration and stagflation
+
+On 29 December 2026, a cap-weighted S&P 500 fund held 36.4% of its capital in 10 stocks and 35.2% in information technology [](#spx). Communication services, which includes Alphabet and Meta, adds nearly 10% [](#sectors), so about 45% depends on technology companies. A broad index holder is therefore also a concentrated investor in AI capital spending. Meanwhile, geopolitical shocks to oil and fertilizer supply can trigger renewed inflation and central-bank rate increases that punish long-term nominal bonds.
+
+[](#baseline) gives an illustrative baseline for $100,000. Looking through the funds, about 3.8% of total capital is in technology: RSP held 16.1%, SCHD 16.3% and VEA 13.8% in late 2026 [](#rsp) [](#schd) [](#vea). The largest company across those three funds comes to about 0.4%, though a fund of energy producers would add more of the largest oil companies. The baseline also keeps fixed-income duration short, and maintains direct energy and commodity ballast against inflation.
+
+{#baseline .wide}
+| sleeve | share | amount | instruments | role |
+|---|---:|---:|---|---|
+| Sovereign liquidity and insured cash | 40% | $40,000 | $25,000 in 1- to 6-month U.S. Treasury bills; $15,000 split across two FDIC-insured high-yield banks | Explicit U.S. sovereign backing on T-bills, with no $250,000 cap and no state or local income tax; yield resets quickly if rates rise |
+| Inflation-protected and short bonds | 25% | $25,000 | $15,000 short and intermediate TIPS; $10,000 in 2- to 5-year U.S. Treasury and high-grade notes | TIPS principal scales with CPI inflation; short to intermediate maturities avoid long-bond rate crashes |
+| De-concentrated global equities | 25% | $25,000 | $8,000 equal-weight S&P 500 (RSP); $8,000 cash-flow dividend value (SCHD); $9,000 unhedged developed international (VEA or VXUS) | Cuts single-stock weight to about 0.2% in RSP; tilts toward profitable adopters of AI in the real economy; adds EUR, CHF, JPY and GBP exposure |
+| Real assets and chokepoint hedges | 10% | $10,000 | $4,000 gold (ETF and physical sovereign bullion coins); $3,000 broad commodities and energy producers; $3,000 public equity REITs (VNQ in an IRA) | Physical coins remove digital custodial risk; commodities hedge oil and grain blockades; REITs give liquid property rent without mortgage debt at 7% or more |
+
+^ An illustrative $100,000 baseline that resists bubbles and stagflation.
+
+_Tax location._ Shelter higher-turnover and ordinary-income assets (RSP, SCHD, commodity funds and especially VNQ) inside IRAs and 401(k)s. Hold U.S. T-bills, which are exempt from state tax, and low-yield international index funds in the taxable part of the Vault.
+
+### Real estate: market, title and wires
+
+- _Market and hidden AI risk._ The average 30-year fixed mortgage was 7.21% on 24 December 2026 [](#pmms), against 4.36–4.64% on Treasury maturities of 1 to 6 months on 28 December [](#h15). At that gap, heavily leveraged rental purchases frequently have negative cash flow. AI also threatens white-collar office property, while broad REIT funds carry AI exposure of their own: VNQ held 8.4% directly in two data-center REITs, EQIX and DLR, on 30 November 2026 [](#vnq). A household that already owns its primary home should avoid allocating further to real estate.
+- _Closing wires._ Real estate closings are prime targets for business email compromise and voice-cloned wire swaps. Never trust emailed or texted wire changes. Collect wire instructions in person, or verify them through an independently looked-up title-company number with challenge questions specific to the transaction, or pay by cashier’s check. If a wire is diverted, request an immediate SWIFT or Fedwire recall from the bank and file an FBI IC3 report within 72 hours, to trigger FinCEN’s Rapid Response freeze.
+- _Deed fraud and seller impersonation._ Skip paid private “title lock” subscriptions, which cannot legally lock public land records. Enroll every owned parcel in the county recorder’s free property-fraud alert system. For mortgage-free homes or vacant land, consult a real estate attorney about holding title in a trust, or keeping a zero-balance HELOC lien open, so that scammers cannot convey a clean, unencumbered title.
+
+{#geopolitical}
+## Geopolitical and structural blind spots
+
+### Drug ingredients and semiconductors
+
+- _Offshore drug dependencies._ In August 2019, 72% of the facilities making active pharmaceutical ingredients (APIs) for the U.S. market were overseas, including 13% in China [](#fda). That counts facilities, not volume. The dependence on China is deeper one step upstream: it is the only source of 41% of the key starting materials used in U.S.-approved APIs [](#ksm). India, which supplies many U.S. generics, buys about 68% of its API imports from China by value [](#india). A trade embargo or East Asian conflict could empty local pharmacy shelves of basic antibiotics, blood-pressure drugs and steroids even while the local grid is intact.
+- _The Taiwan bottleneck._ Even non-technology businesses and household infrastructure depend on advanced East Asian fabrication. A blockade of the Taiwan Strait would freeze supplies of replacement laptops, phones, vehicles, solar inverters and medical diagnostic equipment for years.
+
+{title="What to do"}
+::: note
+Build a rotating reserve of 90–180 days of critical non-controlled maintenance prescriptions, through 90-day fills, early refill windows around day 68–75, or physician-authorized cash-pay emergency scripts. Add sealed over-the-counter basics. Maintain at least one spare, patched, configured laptop and phone, and local encrypted backups, rather than relying on just-in-time replacement.
+:::
+
+### Grid hardware and multi-month outages
+
+Power transformers took an average of 128 weeks to deliver in mid-2025, or about two and a half years, and cost 77% more than in 2019. The units that connect power plants to the grid took more than 160 weeks by early 2026 [](#transformers). Bottlenecks in electrical steel and copper, mineral export curbs, and utilities competing with AI data centers for switchgear and inverters make this worse. If coordinated cyber-physical sabotage damages multiple high-voltage substations, stored gasoline and propane will run out long before utilities receive replacement transformers.
+
+{title="What to do"}
+::: note
+Pair indoor LiFePO~4~ battery banks with 200–800 W of compatible solar panels, so that critical low-wattage loads (medical cooling, water treatment, communications, lighting) keep running through a long outage without gas stations.
+:::
+
+### Subsea cables, GPS spoofing and cloud blackouts
+
+Hybrid maritime sabotage of undersea communication cables, and widespread spoofing of GPS and other satellite navigation by electronic warfare, degrade international financial settlement, cloud routing, and the precision clock timing used by cellular networks and power grids.
+
+{title="What to do"}
+::: note
+Keep these at home: paper road atlases; offline vector maps, downloaded in advance (Organic Maps or OsmAnd), on a spare phone in a Faraday sleeve; a NOAA, AM, FM and shortwave radio; and printed quarterly brokerage and bank statements showing exact CUSIPs, share counts and account numbers, in a fireproof binder.
+:::
+
+### Sovereign debt and financial repression
+
+High sovereign debt and surging net interest costs create an incentive for financial repression: keeping nominal safe yields slightly below true cost-of-living inflation for years, while tightening capital controls during crises.
+
+{title="What to do"}
+::: note
+Diversify beyond paper claims that are entirely in U.S. dollars, with unhedged foreign equities (VEA), CPI-adjusted TIPS, a slice of physical bullion coins inside the gold allocation, and $1,000–$2,500 in small-denomination cash. Keep passports valid with at least 12–18 months remaining, alongside certified civil documents.
+:::
+
+{#physical}
+## Critical infrastructure and physical continuity
+
+The measures here follow the physiological rule of threes: 3 minutes for air and carbon monoxide safety, 3 hours for thermal shelter, 3 days for water and critical maintenance medicines, and 3 weeks for food.
+
+### Power, shelter and communications
+
+- _Tier 1: an indoor core, for all dwellings._ A LiFePO~4~ portable power station of 1,000–2,000 Wh (more than 3,000 cycles, safe indoors), paired with 200–400 W of foldable solar panels that stay within the station’s open-circuit voltage (Voc) limit.
+- _Tier 2: apartments and condos._ Add LiFePO~4~ expansion batteries and window or balcony solar. *Never run a combustion generator indoors or on a balcony: carbon monoxide poisoning is lethal.*
+- _Tier 2: detached homes._ Optionally, a dual-fuel propane and gasoline inverter generator of 3,500–7,500 W, with shelf-stable liquid propane stored in steel tanks. *Operate it strictly outdoors, at least 20 feet (6 m) from openings, with battery-powered digital carbon monoxide alarms indoors.*
+- _One conditioned room._ Heat or cool one small interior room, with sleeping bags rated to −9 °C (15 °F) and wool layers, or 12 V USB fans of 5–10 W.
+- _Family radio._ Stage paired FRS/GMRS two-way radios, and optionally off-grid LoRa Meshtastic text nodes, for contact within 1–5 miles.
+
+### Water storage and purification
+
+- _Storage._ Store at least 1 gallon (about 3.8 L) per person and pet per day for 14 days, in opaque food-grade HDPE (type 2) jugs of 5–7 gallons, raised off concrete floors and rotated every 6 months.
+- _First-hour capture._ Keep a 100-gallon WaterBOB bathtub liner ready to fill at the first sign of a grid or water outage.
+- _The water heater as a reserve._ Know how to close the main water intake valve. It protects the 30–80 gallons of clean water in the hot-water heater if municipal lines suffer sewage or chemical intrusion.
+
+### Water beyond two weeks
+
+One gallon a day covers drinking and little else. Rice, lentils and oats take up about 0.4–0.5 gallons per person per day in cooking, so a household living on dry staples should plan on 1.5 gallons. Storing 90 days of water is rarely practical: at 1 gallon a day it is 90 gallons, or about 750 pounds, for each person. The answer is a source and a way to treat it.
+
+{#supply}
+| days | source | amount |
+|---|---|---|
+| 1–14 | Stored jugs | 14 gallons per person, or 21 on dry staples |
+| 1–14 | WaterBOB and water heater, if filled or isolated in time | Up to 100 gallons, and 30–80 gallons |
+| 15 on | Rain from a roof, treated | About 620 gallons per inch of rain on 1,000 square feet |
+| 15 on | A stream, pond or well, treated | Find it now, and have a way to carry 8.3 pounds per gallon |
+
+^ Where water comes from in a long outage.
+
+Rain and surface water carry germs. Filter them, then boil or disinfect them. Use the cleanest water for drinking and cooking, and the rest for washing and flushing.
+
+### Treating water
+
+Which treatment works depends on the contaminant, as [](#water) shows. *Boiling does not remove chemicals and heavy metals. It concentrates them.*
+
+{#water .wide}
+| contaminant | rolling boil | unscented bleach | hollow fiber and carbon | distillation or reverse osmosis |
+|---|---|---|---|---|
+| Bacteria and protozoa | Effective | Weak against _Cryptosporidium_ | Effective | Effective |
+| Viruses | Effective | Effective | Pair with bleach or boiling, unless a 0.02 µm purifier | Effective |
+| VOCs, fuel and pesticides | Fails | Fails | Reduces traces; not safe after a spill | Not to be relied on after a spill |
+| Heavy metals, or a caustic SCADA overdose | *Dangerous:* concentrates toxins | Fails | Fails on heavy chemical spills | Reduces known metals; after a spill, use sealed stock only |
+
+^ Treatments by contaminant. Boil for 1 minute, or 3 minutes above 2,000 m. Bleach: 6 drops per gallon of 8.25% sodium hypochlorite, for 30 minutes. Hollow fiber: 0.1 µm, followed by activated carbon.
+
+*Treat no water that may hold fuel or toxic chemicals.* The CDC advises that boiling, disinfection and filtration do not make it safe [](#cdcwater). Drink sealed or stored water until the utility gives clearance.
+
+The bleach dose in the table is for clear water. Use 8 drops per gallon if the label says 6% rather than 8.25%, and double either dose if the water is cloudy, colored or very cold [](#epa). Let cloudy water settle and strain it through a clean cloth first. Use only plain, unscented bleach.
+
+Liquid bleach degrades after 6–12 months. Keep dry chlorine dioxide (ClO~2~) tablets or calcium hypochlorite, which have a shelf life of 4–5 years.
+
+### Food for 30–90 days
+
+- _Tier 1: a 30-day working pantry._ Four weeks of the household’s normal shelf-stable foods (canned proteins and beans, pasta, sauces, oats, nut butters, olive oil, UHT milk, coffee, multivitamins), rotated weekly, first in, first out.
+- _Tier 2: a 60-day bulk core, with a life of 10–25 years._ White rice, which unlike brown rice does not go rancid; dried lentils, which cook in 15–20 minutes without soaking and save more than 60% of cooking fuel; rolled oats, beans and iodized salt. Seal them in Mylar bags of 5–7 mil with oxygen absorbers of 300–500 cc, inside 5-gallon food-grade buckets.
+
+These quantities assume about 2,000–2,200 kcal per person per day.
+
+### Cooking and fuel
+
+*Use a camp stove only outdoors, at least 20 feet (6 m) from windows, doors and vents.* An open window is not enough: carbon monoxide from a camp stove can kill, and the CDC advises never to use one inside a home or garage [](#cdcco).
+
+A dual-fuel butane and propane camp stove uses about one canister every 3–4 days. The 30-day pantry can be chosen so that most of it is eaten cold. The 60-day bulk core cannot, and needs 15–20 canisters. Cooking on all 90 days would need 23–30.
+
+Few homes may keep that many indoors. The model fire code NFPA 58, as many states apply it, allows two 1-pound cylinders in each dwelling, garages included [](#nfpa). Local rules differ, so ask the fire department.
+
+- _Detached homes._ Keep fuel outdoors, upright, shaded and away from openings. One 20-pound propane cylinder with a suitable hose holds as much as twenty 1-pound cylinders.
+- _Apartments._ Plan on food that needs no cooking, and heat water with a small electric kettle on the power station if its inverter allows. Do not store extra canisters or cook on a balcony.
+- _Everywhere._ Choose lentils and quick oats over beans, soak what can be soaked, keep the lid on, and finish rice off the heat in an insulated pot.
+
+### Medical kit and sanitation
+
+- _Trauma._ A windlass tourniquet recommended by CoTCCC (CAT Gen 7), hemostatic gauze and a pressure bandage.
+- _Illness._ WHO oral rehydration salts, loperamide, over-the-counter pain and allergy medicines, temporary dental cement, and N95 or P100 masks.
+- _Sanitation._ A toilet-seat lid for a 5-gallon bucket, heavy waste bags, absorbent litter or gel, and 70% alcohol sanitizer.
+
+{#cold}
+### Cold storage for medicines, 2–8 °C
+
+This applies to insulins, biologics, GLP-1s and specialty drops. Use a compact 12 V DC portable compressor refrigerator for medicines, never a weak thermoelectric cooler, set to 4–5 °C (39–41 °F).
+
+The refrigerator draws about 12.5 W on average:
+
+$$`12.5\ \text{W} \times 24\ \text{h} = 300\ \text{Wh per day}`
+
+On 12 V DC from a full 1,000 Wh LiFePO~4~ station, that is just over 3 days without sun. How much longer it runs depends on the sun, as [](#solar) shows. A 200 W panel leaves a margin in summer and falls behind in a cloudy winter week. Where winters are dark, use 400 W, and place the panels outdoors, since a window or a shaded balcony gives much less.
+
+{#solar}
+| peak sun hours a day | 200 W panel | 400 W panels |
+|---|---:|---:|
+| 3 (clear) | Keeps up: 480 Wh | Keeps up: 960 Wh |
+| 1.5 (overcast) | About 16 days: 240 Wh | Keeps up: 480 Wh |
+| 1 (dark winter week) | About 7 days: 160 Wh | Keeps up: 320 Wh |
+| 0 | About 3 days | About 3 days |
+
+^ How long a 1,000 Wh station runs a refrigerator that uses 300 Wh a day, and the energy gathered each day. Panels are taken to deliver 80% of their rating. In hot rooms the refrigerator uses more.
+
+If the cold chain fails, do not throw insulin away at once. The FDA says that insulin in the manufacturer’s vials or cartridges, opened or not, may be kept between 59 and 86 °F (15–30 °C) for up to 28 days and still work [](#insulin). Other medicines differ, so ask a pharmacist now what each one allows, and write it on the box.
+
+{title="Never let these medicines freeze"}
+::: warning
+Never pack biologics or insulin directly against water-ice packs from a freezer at −18 °C (0 °F). Freezing irreversibly denatures protein drugs within minutes, even if they thaw clear. Do not use insulin that has been frozen. Use phase-change packs at +4 °C, water-activated FRIO evaporative pouches (for in-use pens that may be kept at room temperature), and a digital probe thermometer with audible alarms at 2.5 °C and 7.5 °C.
+:::
+
+{#actions .fresh}
+## Action lists
+
+### First 72 hours: immediate hardening
+
+- [ ] Work out the runway: liquid reserves divided by a month of essential expenses.
+- [ ] Create a standalone, unpublicized email address for finance only.
+- [ ] Order two FIDO2 hardware security keys (about $50–$100) and register both on email, both Vault custodians and the password manager.
+- [ ] Turn on ACATS and money-transfer lockdown at every brokerage and retirement custodian.
+- [ ] Place free security freezes at Equifax, Experian, TransUnion, ChexSystems and NCTUE.
+- [ ] Set an offline family safe word for emergency and financial phone calls.
+- [ ] Enroll owned real estate in the county recorder’s free property-fraud alerts.
+- [ ] Withdraw $1,000–$2,500 in small bills ($1–$20), and stage 3 days of bottled water at home.
+
+### Days 4–30: income, accounts, portfolio and paperwork
+
+- [ ] Bring the reserve toward 6–12 months of essential expenses.
+- [ ] Review health, disability, life, home, flood and umbrella cover against [](#policies).
+- [ ] Sign or update wills, powers of attorney and health-care proxies, and check every beneficiary designation.
+- [ ] Split the Vault (85–90% of assets) across two unaffiliated custodians, moving holdings in kind, with at least 3 months of essentials at each.
+- [ ] Disable debit, checkwriting, margin and P2P at both, block incoming ACH debits or turn on alerts, and delete their routing numbers from daily checking apps.
+- [ ] Open a redundant backup account at an unaffiliated institution and fund it with 1 month of expenses.
+- [ ] Set a monthly reminder to read every bank and brokerage statement.
+- [ ] Revoke unused third-party OAuth and screen-scraping connections across email and financial accounts.
+- [ ] Once the reserve is full, and if the shift suits the household’s horizon, rebalance to the baseline in [](#baseline), using tax-advantaged IRAs and 401(k)s first to minimize tax drag:
+
+  - [ ] 40% short U.S. T-bills (1–6 months) and FDIC-insured cash at several banks.
+  - [ ] 25% short and intermediate TIPS, and high-grade notes of 2–5 years.
+  - [ ] 25% de-concentrated equities: equal-weight (RSP), cash-flow value (SCHD) and unhedged international (VEA or VXUS).
+  - [ ] 10% real assets: 4% gold, including physical bullion coins; 3% broad commodities and energy; 3% REITs (VNQ in an IRA).
+
+- [ ] Renew any family passport with less than 18 months of validity.
+- [ ] Print current bank and brokerage CUSIP statements, deeds, IDs and contacts into a fireproof binder, and encrypt digital copies locally with AES-256.
+- [ ] Start the 90–180 day prescription reserve. Switch daily prescriptions to 90-day fills, refill on the earliest eligible day (68–75), and ask the physician for cash-pay backup scripts for critical generics and antibiotics.
+
+### Days 31–90: physical infrastructure and supplies
+
+- [ ] _Water._ Store 14 gallons per person, or 21 on dry staples, in food-grade HDPE jugs off concrete. Put a WaterBOB by the bathtub and locate the main water shutoff valve. Buy a 0.1 µm filter with activated carbon, and ClO~2~ tablets or unscented bleach. Find a source for days 15–90.
+- [ ] _Power._ Buy a LiFePO~4~ power station of 1,000–2,000 Wh and solar panels of 200 W, or 400 W where winters are dark, and test solar charging outdoors. Install battery-powered digital carbon monoxide alarms.
+- [ ] _Hardware._ Configure one spare patched laptop and phone, with offline maps, inside a Faraday sleeve. Stage a NOAA crank radio, GMRS radios and a paper road atlas.
+- [ ] _Food._ Build a 30-day working pantry, and 60 days of white rice, lentils and oats sealed in Mylar in 5-gallon buckets. Stage a camp stove for outdoor use, with fuel stored outdoors within the local limit.
+- [ ] _Medical._ Assemble the trauma kit (CAT tourniquet, hemostatic gauze), rehydration salts, over-the-counter medicines and the bucket-sanitation kit.
+- [ ] _Cold storage, if such medicines are used._ With water vials in place of medicines, run a 48-hour dry test at 4 °C of the 12 V DC compressor refrigerator, the +4 °C phase-change packs, and the probe with alarms at 2.5 °C and 7.5 °C.
+
+### Every 6 months, on the daylight saving weekends
+
+- [ ] Work out the runway again, and review insurance and beneficiaries.
+- [ ] Rotate stored water jugs, pantry items and liquid household bleach.
+- [ ] Charge LiFePO~4~ batteries to 80–100%. Test the batteries of carbon monoxide alarms, smoke alarms and thermometers. Boot the spare laptop and phone and apply security patches.
+- [ ] Print updated quarterly CUSIP brokerage statements for the offline binder.
+- [ ] Verify ACATS locks, credit freezes, the backup hardware key, county deed history, and portfolio drift within ±5%.
+
+{.unnumbered}
+## References
+
+::: references
+- {#ssa}
+  Social Security Administration. Disability and death probability tables for insured workers who attain age 20 in 2026. _Actuarial Note 2026.6_, July 2026. <https://www.ssa.gov/oact/NOTES/ran6/an2026-6.pdf>
+- {#eeoc}
+  Equal Employment Opportunity Commission. Understanding waivers of discrimination claims in employee severance agreements. <https://www.eeoc.gov/laws/guidance/qa-understanding-waivers-discrimination-claims-employee-severance-agreements>
+- {#dol}
+  Department of Labor. FAQs on COBRA continuation health coverage for workers. <https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/faqs/cobra-continuation-health-coverage-workers>
+- {#cms}
+  Centers for Medicare & Medicaid Services. COBRA coverage and the Marketplace, 2022. <https://www.cms.gov/marketplace/agents-brokers/files/cobra-coverage-marketplace.pdf>
+- {#fema}
+  National Flood Insurance Program. Answers to questions about the NFIP, 2023. <https://agents.floodsmart.gov/sites/default/files/media/document/2025-07/fema-answers-to-questions-about-nfip-brochure-06-2023.pdf>
+- {#rege}
+  Consumer Financial Protection Bureau. Official interpretation of 12 CFR 1005.6, liability of consumer for unauthorized transfers. <https://www.consumerfinance.gov/rules-policy/regulations/1005/interp-6/>
+- {#spx}
+  InsiderFinance. S&P 500 companies by weight, from SPY holdings of 29 December 2026. <https://www.insiderfinance.io/sp-500-companies>
+- {#sectors}
+  Admiral Markets. S&P 500 sector weights in December 2026. <https://admiralmarkets.com/analytics/traders-blog/sp500-sectors-2026>
+- {#pmms}
+  Freddie Mac. Primary Mortgage Market Survey, 24 December 2026. <https://www.freddiemac.com/pmms>
+- {#h15}
+  Federal Reserve Board. Selected interest rates (H.15), 29 December 2026. <https://www.federalreserve.gov/releases/h15/>
+- {#vnq}
+  Vanguard. Vanguard Real Estate ETF (VNQ), holdings as of 30 November 2026. <https://advisors.vanguard.com/investments/products/vnq/vanguard-real-estate-etf>
+- {#rsp}
+  Yahoo Finance. Invesco S&P 500 Equal Weight ETF (RSP), sector weightings, accessed December 2026. <https://uk.finance.yahoo.com/quote/RSP/>
+- {#schd}
+  Velt Alpha. Schwab U.S. Dividend Equity ETF (SCHD), holdings as of 13 December 2026. <https://veltalpha.com/ticker/SCHD/holdings>
+- {#vea}
+  Yahoo Finance. Vanguard FTSE Developed Markets ETF (VEA), sector weightings, accessed December 2026. <https://finance.yahoo.com/quote/VEA/holdings/>
+- {#fda}
+  Food and Drug Administration. Safeguarding pharmaceutical supply chains in a global economy. Testimony, 30 October 2019. <https://www.fda.gov/news-events/congressional-testimony/safeguarding-pharmaceutical-supply-chains-global-economy-10302019>
+- {#ksm}
+  Rechenberg, A. Written testimony to the House Foreign Affairs Committee, citing the U.S. Pharmacopeia, 19 November 2026. <https://docs.house.gov/meetings/FA/FA05/20261119/119606/HHRG-119-FA05-Wstate-RechenbergA-20261119.pdf>
+- {#india}
+  DrugPatentWatch. API sourcing in emerging markets, citing Brookings, 2026. <https://www.drugpatentwatch.com/blog/api-sourcing-in-emerging-markets-the-new-epicenter-of-opportunity-and-risk/>
+- {#transformers}
+  EnergyNews. Transformer shortage: 128-week lead times, prices up 77%, citing Wood Mackenzie, 2026. <https://energynews.biz/transformer-shortage-ai-data-centers/>
+- {#cdcwater}
+  Centers for Disease Control and Prevention. Safe water messages for emergencies. <https://stacks.cdc.gov/view/cdc/48556/cdc_48556_DS1.pdf>
+- {#epa}
+  Environmental Protection Agency. Emergency disinfection of drinking water. <https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water>
+- {#insulin}
+  Food and Drug Administration. Information regarding insulin storage and switching between products in an emergency. <https://cacmap.fda.gov/drugs/emergency-preparedness-drugs/information-regarding-insulin-storage-and-switching-between-products-emergency>
+- {#cdcco}
+  Centers for Disease Control and Prevention. What to do to protect yourself during a power outage. <https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html>
+- {#nfpa}
+  Minnesota State Fire Marshal. LP gas inside buildings. <https://dps.mn.gov/divisions/sfm/fire-code/fire-code-information-topic/lp-gas-inside-buildings>
+:::
+
+{#card .fresh}
+## Emergency card: the first 15 minutes
+
+Print this page and keep it offline.
+
+### An account or wire is hacked
+
+1. Call the custodian’s fraud desk, on the number from a physical card or statement.
+2. Demand a SWIFT or Fedwire recall, and an ACATS and ACH freeze.
+3. File a report at ic3.gov within 72 hours, for the FinCEN freeze.
+4. Rotate credentials from a clean device with hardware MFA.
+
+### An urgent call about a crisis or a wire
+
+1. Say nothing sensitive.
+2. Ask for the family safe word.
+3. Hang up completely.
+4. Call back on a number saved offline beforehand.
+
+### Wire instructions change before a real estate closing
+
+1. Assume fraud. Never wire to emailed updates.
+2. Verify in person or through an independently sourced corporate number, or use a cashier’s check.
+
+### The grid goes down
+
+1. Fill the WaterBOB immediately.
+2. Unplug sensitive appliances, to protect them from surges.
+3. Move medicines kept at 2–8 °C to the 12 V DC compressor cooler on the LiFePO~4~ battery.
+4. Tune in to NOAA radio on the hour.
+
+### A chemical or SCADA alert for municipal water
+
+1. *Do not boil the water. Boiling concentrates chemicals.*
+2. Shut the main water intake valve, to protect the reserve in the water heater.
+3. Drink only sealed water stored in HDPE until the chemical alert is cleared.

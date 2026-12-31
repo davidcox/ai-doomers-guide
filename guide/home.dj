@@ -1,0 +1,38 @@
+{url="@URL@" name="AI Doomer’s Guide" line="Weathering the AIpocalypse" nav="start; checklists; emergency; PDF=@URL@/@PDF@" forms="pages" contents="no"}
+# @TITLE@
+
+{.lede}
+How a household can prepare for cyber, financial and physical failures.
+
+{title="Disclaimer"}
+::: note
+@DISCLAIMER@
+:::
+
+::: ways
+[What to do first](start.dj) [Emergency card](emergency.dj)
+:::
+
+## If you do only three things
+
+::: ideas
+### Know your runway
+
+Divide your cash and T-bills by a month of essentials. Aim for 6 to 12 months. [Income](income.dj)
+
+### Lock your accounts
+
+Freeze your credit, buy two security keys, lock transfers, and agree on a family safe word. [Security](security.dj)
+
+### Cover a short outage
+
+Keep 3 days of water, a light, and a battery carbon monoxide alarm. [Water](water.dj)
+:::
+
+## The guide
+
+{from="start income security accounts portfolio supply power water food medical checklists emergency"}
+::: pages
+:::
+
+Prefer paper? [Download the whole guide as a PDF](@PDF@), version @VERSION@.
